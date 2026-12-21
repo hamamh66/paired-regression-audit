@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this software and the original datasets."
 title: "Paired regression audit: minimax class counts for classifier updates"
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-20
 license: MIT
 authors:

@@ -177,4 +177,10 @@ def run():
         for k in range(10):
             z=[v for v in curves if v['dataset']==ds and v['k']==k]
             if z:print(k,*[round(100*np.mean([v[t] for v in z]),3) for t in ['optimal','observed','random','greedy']],sum(v['optimal']<v['greedy'] for v in z))
-if __name__=='__main__':run()
+if __name__=='__main__':
+    import io, contextlib
+    with contextlib.redirect_stdout(io.StringIO()) as report:
+        run()
+    with open('summary.txt','w') as output:
+        output.write(report.getvalue())
+    print(report.getvalue(),end='')

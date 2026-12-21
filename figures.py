@@ -40,7 +40,7 @@ def make():
    if key=='random':t(x,30,j,10,ink,False,1)
  for x,col,name in [(29,grey,'Marginals'),(170,teal,'Plus total'),(365,grey,'Random'),(466,teal,'Minimax'),(577,red,'Realised')]:
   dot(x,10,col,4);t(x+9,6,name,11)
- t(687,63,'Class counts retained',10,ink,False,2);c.save()
+ t(693,221,'Class counts retained',10,ink,False,2);c.save()
  c=Canvas('switches.pdf',pagesize=(650,235),invariant=True);c.setAuthor('H. Hamam')
  t(6,213,'A   One extra correct prediction',14,ink,True)
  t(307,213,'B   Regressions by true digit',14,ink,True)

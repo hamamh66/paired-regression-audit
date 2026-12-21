@@ -1,0 +1,57 @@
+regime identified tightened unchanged | median bits margins, total
+Iris 31 149 5 | 4.32 1.58
+Wine 176 4 2 | 2.0 0.0
+WDBC 2 190 0 | 6.23 1.79
+Digits 0 32 168 | 21.68 16.83
+example profiles margins 207063920700 with total 671423676
+example k 0 queries [] profiles 671423676
+example k 1 queries [1] profiles 17155788
+example k 2 queries [1, 9] profiles 1117278
+example k 3 queries [1, 3, 9] profiles 101730
+example k 4 queries [1, 3, 8, 9] profiles 8365
+example k 5 queries [1, 2, 3, 8, 9] profiles 1161
+example k 6 queries [1, 2, 4, 5, 8, 9] profiles 101
+example k 7 queries [1, 2, 4, 5, 6, 8, 9] profiles 15
+example k 8 queries [2, 3, 4, 5, 6, 7, 8, 9] profiles 3
+example k 9 queries [1, 2, 3, 4, 5, 6, 7, 8, 9] profiles 1
+Digits mean bits k 0 18.6
+Digits mean bits k 1 14.78
+Digits mean bits k 2 11.58
+Digits mean bits k 3 8.98
+Digits mean bits k 4 6.61
+Digits mean bits k 5 4.43
+Digits mean bits k 6 2.41
+Digits mean bits k 7 1.25
+Digits mean bits k 8 0.39
+Digits mean bits k 9 0.0
+Digits mean bits margins only 24.34
+verdict 0.01 Iris classes 555 breaches 227 oracle mean 0.87 unresolved/settled-comparisons margins:359/0 0:289/31 1:11/175 2:0/185
+verdict 0.01 Wine classes 546 breaches 211 oracle mean 0.033 unresolved/settled-comparisons margins:177/8 0:8/176 1:0/182 2:0/182
+verdict 0.01 WDBC classes 384 breaches 215 oracle mean 0.573 unresolved/settled-comparisons margins:267/19 0:168/82 1:0/192
+verdict 0.01 Digits classes 2000 breaches 1129 oracle mean 5.73 unresolved/settled-comparisons margins:1422/0 0:1422/0 1:1262/0 2:1070/1 3:872/4 4:671/11 5:447/29 6:237/99 7:147/130 8:56/162 9:0/200
+verdict 0.01 Digits uniform unresolved 1422.0 1279.8 1137.3 993.9 848.0 697.3 537.7 365.3 178.3 0.0
+verdict 0.02 Iris classes 555 breaches 122 oracle mean 0.622 unresolved/settled-comparisons margins:352/0 0:210/70 1:4/181 2:0/185
+verdict 0.02 Wine classes 546 breaches 109 oracle mean 0.027 unresolved/settled-comparisons margins:156/29 0:6/177 1:0/182 2:0/182
+verdict 0.02 WDBC classes 384 breaches 130 oracle mean 0.521 unresolved/settled-comparisons margins:236/12 0:137/92 1:0/192
+verdict 0.02 Digits classes 2000 breaches 513 oracle mean 4.945 unresolved/settled-comparisons margins:1247/0 0:1247/0 1:1078/0 2:879/4 3:634/27 4:458/48 5:304/74 6:181/122 7:83/150 8:12/188 9:0/200
+verdict 0.02 Digits uniform unresolved 1247.0 1122.0 995.7 866.7 734.0 595.8 449.9 294.8 134.3 0.0
+verdict 0.05 Iris classes 555 breaches 52 oracle mean 0.4 unresolved/settled-comparisons margins:327/0 0:128/111 1:3/182 2:0/185
+verdict 0.05 Wine classes 546 breaches 7 oracle mean 0.005 unresolved/settled-comparisons margins:69/113 0:1/181 1:0/182 2:0/182
+verdict 0.05 WDBC classes 384 breaches 16 oracle mean 0.224 unresolved/settled-comparisons margins:193/0 0:43/149 1:0/192
+verdict 0.05 Digits classes 2000 breaches 101 oracle mean 2.345 unresolved/settled-comparisons margins:552/0 0:540/5 1:342/51 2:199/137 3:134/141 4:85/144 5:36/175 6:6/194 7:2/198 8:3/197 9:0/200
+verdict 0.05 Digits uniform unresolved 540.0 475.2 409.2 341.9 274.0 205.7 136.7 71.6 22.3 0.0
+settle 0.01 Iris exact-guarantee 166 largest-capacity 163 random-unresolved 164.2 oracle 161
+settle 0.01 Wine exact-guarantee 6 largest-capacity 6 random-unresolved 6 oracle 6
+settle 0.01 WDBC exact-guarantee 190 largest-capacity 110 random-unresolved 110 oracle 110
+settle 0.01 Digits exact-guarantee 1548 largest-capacity 1301 random-unresolved 1309.2 oracle 1146
+settle 0.02 Iris exact-guarantee 166 largest-capacity 119 random-unresolved 117.5 oracle 115
+settle 0.02 Wine exact-guarantee 6 largest-capacity 5 random-unresolved 5 oracle 5
+settle 0.02 WDBC exact-guarantee 190 largest-capacity 100 random-unresolved 100 oracle 100
+settle 0.02 Digits exact-guarantee 1548 largest-capacity 1101 random-unresolved 1148.9 oracle 989
+settle 0.05 Iris exact-guarantee 166 largest-capacity 75 random-unresolved 76.2 oracle 74
+settle 0.05 Wine exact-guarantee 6 largest-capacity 1 random-unresolved 1 oracle 1
+settle 0.05 WDBC exact-guarantee 190 largest-capacity 43 random-unresolved 43 oracle 43
+settle 0.05 Digits exact-guarantee 1548 largest-capacity 518 random-unresolved 517.0 oracle 469
+one-sort planner agrees with the reference planner on (benchmark budgets, random instances) 3485 20000
+cost planner agrees with exhaustive search on 20000 random instances
+knapsack embedding verified on 3000 random instances
